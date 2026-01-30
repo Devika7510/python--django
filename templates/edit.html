@@ -1,0 +1,24 @@
+<html>
+    <head>
+        <title>form</title>
+    </head>
+    <body>
+        
+    <h2>User Details</h2>
+    <form method="POST">
+         {% csrf_token %}
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" value="{{ students.name }}"><br><br>
+
+        <label for="age">Age</label>
+        <input type="number" id="age" name="age" value="{{ students.age}} "><br><br>
+
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob" name="dob" value="{{ students.dob|date:'Y-m-d' }}"><br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+
+    </body>
+</html>

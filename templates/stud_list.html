@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student List</title>
+</head>
+<body>
+
+<h2>Entered Student Details</h2>
+
+<table border="1">
+    <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Date of Birth</th>
+        <th>Edit</th>
+        <th>Delete</th>
+    </tr>
+
+    {% for s in students %}
+    <tr>
+        <td>{{ s.name }}</td>
+        <td>{{ s.age }}</td>
+        <td>{{ s.dob }}</td>
+        <td><a href="{% url 'edit' s.id %}">Edit</a></td>
+        <td><a href="{% url 'delete' s.id %}">Delete</a></td>
+    </tr>
+    {% endfor %}
+  
+</table>
+
+<br>
+<a href="{% url 'form' %}">Go Back to Form</a>
+
+</body>
+</html>

@@ -1,0 +1,28 @@
+<html>
+    <head>
+        <title>form</title>
+    </head>
+    <body>
+        
+    <h2>User Details</h2>
+    <form method="POST">
+         {% csrf_token %}
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="age">Age</label>
+        <input type="number" id="age" name="age" required><br><br>
+
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob" name="dob" required><br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+    
+
+    <a href="{% url 'stud_list' %}">View Entered Data</a>
+
+    
+
+    </body>
+</html>
